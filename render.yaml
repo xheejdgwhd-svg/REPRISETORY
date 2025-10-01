@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: adbo-sub-bot
+    env: python
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: python ADBOBV2SUB.py
